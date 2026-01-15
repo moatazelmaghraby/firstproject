@@ -1,14 +1,8 @@
 body {
     color: red;
-    background-color: blue;
-    font-size: 24px;
-    font-weight: bold;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    padding: 10px;
-    margin: 10px;
-    border: 1px solid black;
-    border-radius: 10px;
-    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
-    text-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    background-color: #fff;
+    background-image:
+        repeating-linear-gradient(90deg, red 0, red 12px, orange 12px, orange 24px, yellow 24px, yellow 36px, green 36px, green 48px, blue 48px, blue 60px, indigo 60px, indigo 70px, violet 70px, violet 80px),
+        repeating-linear-gradient(0deg, red 0, red 12px, orange 12px, orange 24px, yellow 24px, yellow 36px, green 36px, green 48px, blue 48px, blue 60px, indigo 60px, indigo 70px, violet 70px, violet 80px);
+    background-size: 80px 80px;
 }
